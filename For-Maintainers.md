@@ -5,7 +5,8 @@
 2. Edit the root CMakeLists.txt.
     * Change the `HARDCODED_VERSION` to the new one.
     * Set `IS_RELEASE` to `TRUE`.
-3. Edit debian/changelog and add the ChangeLog contents there as well.
+3. Run `make dch` in the build directory.
+    * Edit debian/changelog and add the ChangeLog contents there as well.
 4. Make a commit and push it.
 5. Publish the release.
 6. `git pull`
