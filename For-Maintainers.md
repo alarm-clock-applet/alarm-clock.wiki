@@ -15,3 +15,8 @@
 10. Run `__tools/update_data.sh`.
 11. Run `__tools/releases_to_posts.py`.
 12. Make a commit and push it.
+
+Then, before making any more changes:
+1. Edit the root CMakeLists.txt.
+    * Set `IS_RELEASE` to `FALSE`.
+2. Make a commit and push it.
